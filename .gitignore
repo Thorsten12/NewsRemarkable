@@ -1,0 +1,6 @@
+config.json
+
+News_Archive/*
+!News_Archive/.gitkeep
+
+last_sync.txt
